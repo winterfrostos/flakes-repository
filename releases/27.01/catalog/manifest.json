@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "release": "27.01",
+  "distribution": "trixie",
+  "architecture": "amd64",
+  "generated": "2027-01-01T03:55:41.668670+00:00",
+  "catalog": "full-index.json.gz",
+  "signature": "full-index.json.sig",
+  "sha256": "eb919b95588d0e6fabd1be114af89c0ca124d7f19b5d69429804938f2e71c0a6",
+  "size": 8965609
+}
