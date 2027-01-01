@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "release": "27.01",
+  "from_build": "rc2",
+  "to_build": "stable",
+  "architecture": "amd64",
+  "migration": {
+    "file": "moonstone-migration.frost",
+    "sha256": "7ea9b51a3d5da8c6d3b4dd455ae6ba8f2ca5619235679fb23b8b967b7f54bca2",
+    "size": 286720,
+    "format": "frost"
+  },
+  "reboot_required": true
+}
